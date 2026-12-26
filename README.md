@@ -23,7 +23,7 @@ Clone into your AI agent's skills directory:
 
 ```bash
 # Example for Antigravity / Claude Code global skills folder
-git clone https://github.com/<YOUR-USERNAME>/mc-animation-sleto.git
+git clone https://github.com/Sletoyt/mc-animation-sleto.git
 ```
 
 Or paste the GitHub URL directly to your AI agent and ask it to install `mc-animation-sleto`.
