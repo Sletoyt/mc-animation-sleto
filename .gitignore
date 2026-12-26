@@ -1,0 +1,39 @@
+# OS & editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+__pycache__/
+*.pyc
+.venv/
+
+# Engine build & runtime (never push to GitHub!)
+engine/.gradle/
+engine/build/
+engine/run/
+engine/jdk/
+engine/pyenv/
+engine/whisper/
+engine/models/
+engine/out/
+engine/expanded/
+
+# Personal skins & voice clones (each user provides their own!)
+engine/skins/*.png
+voice/samples/*.wav
+voice/samples/*.mp3
+voice/voices.json
+
+# Generated movie outputs & temp files
+audio_build/
+work/
+out/
+final_thumbs/
+*.mp4
+*.mkv
+*.mov
+*.zip
+assets/bgm/*.mp3
+assets/bgm/*.wav
+assets/sfx/*.mp3
+assets/sfx/*.wav
