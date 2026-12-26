@@ -1,0 +1,26 @@
+mc-animation-sleto
+Movie-style 16:9 Hindi Minecraft Animation Skill & Upgraded Scene Engine
+Extensions & movie workflow Copyright (c) 2026 sleto.
+Base Scene Engine Copyright (c) 2026 the Scene Engine authors (https://github.com/tenaxtime/claude-mc-shorts).
+
+All rights reserved, except as allowed below.
+
+You may, free of charge:
+- download, install and use everything in this repository (the skill, the upgraded Scene Engine mod, its tools,
+  voice pipeline, thumbnail tools and examples) to make your own videos;
+- change it in any way for your own use, including letting an AI assistant edit it while making your videos;
+- fork it on GitHub with this attribution preserved.
+
+You may not:
+- sell it, or a changed copy of it, or any part of it, or charge for access to it (on its own or as part of a course,
+  community, bundle or product);
+- republish it, or a changed copy of it, anywhere other than GitHub.
+
+The videos, replays, plans, audio mixes, thumbnails and logs you make with it are yours, including for monetised channels.
+
+IT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY ARISING FROM ITS USE.
+
+Minecraft is a trademark of Mojang/Microsoft; this project is not affiliated with them.
+Flashback, Iris, Sodium, Complementary Reimagined, whisper.cpp, Adoptium Java 25 and VoiceStudio are separate
+projects by their own authors and are not included in this repository.

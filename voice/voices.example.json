@@ -1,0 +1,44 @@
+{
+  "backend": "voicestudio_api",
+  "voicestudio_url": "http://127.0.0.1:7860/api/tts",
+  "cli_template": "",
+  "language": "hi",
+  "sample_rate": 48000,
+  "characters": {
+    "NARRATOR": {
+      "display_name": "Narrator",
+      "default_sample": "samples/narrator_neutral.wav",
+      "emotions": {
+        "calm": "samples/narrator_neutral.wav",
+        "excited": "samples/narrator_excited.wav",
+        "suspense": "samples/narrator_suspense.wav"
+      },
+      "speed": 1.0,
+      "pitch_semitones": 0.0
+    },
+    "MAIN": {
+      "display_name": "Main Character (User Skin)",
+      "default_sample": "samples/main_neutral.wav",
+      "emotions": {
+        "neutral": "samples/main_neutral.wav",
+        "excited": "samples/main_excited.wav",
+        "shocked": "samples/main_shocked.wav",
+        "sad": "samples/main_sad.wav",
+        "angry": "samples/main_angry.wav"
+      },
+      "speed": 1.0,
+      "pitch_semitones": 0.0
+    },
+    "DOST": {
+      "display_name": "Side Character",
+      "default_sample": "samples/dost_neutral.wav",
+      "emotions": {
+        "neutral": "samples/dost_neutral.wav",
+        "funny": "samples/dost_funny.wav",
+        "scared": "samples/dost_scared.wav"
+      },
+      "speed": 1.04,
+      "pitch_semitones": 0.0
+    }
+  }
+}

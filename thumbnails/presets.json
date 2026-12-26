@@ -1,0 +1,65 @@
+{
+  "size": [1280, 720],
+  "presets": [
+    {
+      "id": "shock_red",
+      "style": "High-contrast red warning glow + explosive headline",
+      "accent": [255, 52, 52],
+      "text_color": [255, 230, 40],
+      "outline_color": [15, 10, 10],
+      "position": "left",
+      "vignette": 0.55,
+      "badge": "WTF?!"
+    },
+    {
+      "id": "secret_gold",
+      "style": "Golden cinematic spotlight + mystery curiosity",
+      "accent": [255, 195, 20],
+      "text_color": [255, 255, 255],
+      "outline_color": [20, 14, 0],
+      "position": "top",
+      "vignette": 0.45,
+      "badge": "SECRET!"
+    },
+    {
+      "id": "versus_split",
+      "style": "Cyan vs Orange dramatic tension look",
+      "accent": [40, 225, 255],
+      "text_color": [255, 240, 80],
+      "outline_color": [0, 12, 24],
+      "position": "bottom",
+      "vignette": 0.4,
+      "badge": "99% FAIL"
+    },
+    {
+      "id": "dark_horror",
+      "style": "Cold blue-purple shadow horror mood",
+      "accent": [155, 75, 255],
+      "text_color": [255, 95, 95],
+      "outline_color": [10, 0, 18],
+      "position": "left",
+      "vignette": 0.65,
+      "badge": "REAL?!"
+    },
+    {
+      "id": "neon_hype",
+      "style": "Ultra-bright green hype Minecraft pop",
+      "accent": [70, 255, 110],
+      "text_color": [255, 255, 255],
+      "outline_color": [8, 22, 8],
+      "position": "top_left",
+      "vignette": 0.35,
+      "badge": "100% TRUE"
+    },
+    {
+      "id": "story_epic",
+      "style": "Clean epic movie poster thumbnail",
+      "accent": [255, 140, 40],
+      "text_color": [255, 245, 220],
+      "outline_color": [18, 8, 2],
+      "position": "bottom_left",
+      "vignette": 0.5,
+      "badge": "FULL MOVIE"
+    }
+  ]
+}
